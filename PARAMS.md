@@ -1,6 +1,8 @@
 # Paramètres du devoir
 
-Email: A_COMPLETER
-Port: A_COMPLETER
-Tag: A_COMPLETER
-Code de seance: A_COMPLETER
+Email: A\_COMPLETER
+Port:8028
+
+Tag: A\_COMPLETER
+Code de seance: A\_COMPLETER
+
