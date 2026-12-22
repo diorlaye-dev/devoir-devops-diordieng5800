@@ -1,6 +1,8 @@
 # Paramètres du devoir
 
-Email: A_COMPLETER
-Port: A_COMPLETER
-Tag: A_COMPLETER
-Code de seance: A_COMPLETER
+Email: diordieng5800@gmail.com
+Port:9999
+
+Tag: diordieng5800
+Code de seance: D501
+
